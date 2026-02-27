@@ -1,0 +1,7 @@
+pandas
+numpy>=1.26
+matplotlib
+geopandas
+bertopic
+wordcloud
+openai

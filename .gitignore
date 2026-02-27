@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+label_results/
+Topic_Model_Results/
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+
+# Dependency folders
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+
