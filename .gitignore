@@ -1,4 +1,4 @@
-# OS files
+x# OS files
 .DS_Store
 Thumbs.db
 
@@ -12,6 +12,9 @@ logs/
 
 # Environment variables
 .env
+.env.local
+*.env
+
 
 # Dependency folders
 node_modules/

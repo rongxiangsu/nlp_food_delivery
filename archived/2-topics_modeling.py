@@ -29,6 +29,8 @@ plt.rcParams.update(
      'ytick.minor.visible': True, 'ytick.right': True, 'axes.linewidth': 0.5, 'grid.linewidth': 0.5,
      'lines.linewidth': 1.5, 'legend.frameon': False, 'savefig.bbox': 'tight', 'savefig.pad_inches': 0.05})
 
+openai.api_key = ''
+deepseek = ''
 
 ############# 1. Read data #############
 # read station data

@@ -7,6 +7,10 @@ from tqdm import tqdm
 import openai
 from openai import OpenAI
 
+# openai.api_key = ''
+openai.api_key = ''
+# deepseek = ''
+deepseek = ''
 
 
 ############# Assign a topic and score to each review based on GPT #############
