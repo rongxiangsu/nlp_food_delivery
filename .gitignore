@@ -5,6 +5,7 @@ Thumbs.db
 label_results/
 Topic_Model_Results/
 .ipynb_checkpoints/
+data/
 
 # Logs
 *.log
