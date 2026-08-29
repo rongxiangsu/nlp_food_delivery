@@ -1,0 +1,11 @@
+Topic,Morans_I,Pvalue,Significant,N_Tracts
+Food_Quality,-0.009762201127461947,0.287,False,1416
+Service_Quality,-0.006582068746799528,0.365,False,1336
+Variety_of_Options,0.06108153848870481,0.179,False,286
+Pickup_Experience,0.02086503254226602,0.157,False,1085
+Delivery_Performance,-0.03460170983750303,0.058,False,1166
+Pricing_and_Value,0.02458680039479954,0.178,False,896
+Online_Ordering,-0.059840559223293344,0.198,False,366
+Health_and_Safety,-0.10659870551774188,0.205,False,191
+Order_Accuracy,-0.02243970039415137,0.285,False,684
+Special_Dietary_Options,-0.6554495593260116,0.226,False,26
