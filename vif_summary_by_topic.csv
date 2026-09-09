@@ -1,0 +1,11 @@
+Topic,Max_VIF,Predictor
+Delivery_Performance,6.557365107877247,pct_bachelors_std
+Pricing_and_Value,6.034906459593815,pct_bachelors_std
+Service_Quality,6.010696968358037,pct_bachelors_std
+Variety_of_Options,5.994799209272053,pct_bachelors_std
+Order_Accuracy,5.982662168051636,pct_bachelors_std
+Online_Ordering,5.941799516053554,pct_bachelors_std
+Food_Quality,5.931700229159142,pct_bachelors_std
+Health_and_Safety,5.809172757209125,pct_bachelors_std
+Special_Dietary_Options,5.759767516989056,pct_bachelors_std
+Pickup_Experience,5.422112431655875,pct_bachelors_std
